@@ -18,3 +18,19 @@ The project does not yet predict loan default. Lender policies have not been ind
 ## Data
 
 Applicant records and the lender-policy workbook are excluded from this repository.
+
+## Run locally
+
+Install the dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Place the applicant datasets in `data/` and the lender-policy workbook in `lender_research/`. These files are not included in the repository, so the dashboard won’t run with the repository alone.
+
+Start the dashboard:
+
+```bash
+streamlit run dashboard/app.py
+```
